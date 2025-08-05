@@ -1,3 +1,3 @@
 ¥¥1122##{
-"com.transvault.ios":true
+"com.transvault.ios":1
 }¥¥1122##
