@@ -1,1 +1,3 @@
-Welcome to the hailong wiki!
+{
+"aaaaa":true
+}
